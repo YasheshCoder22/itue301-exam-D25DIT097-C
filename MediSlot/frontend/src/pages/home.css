@@ -1,0 +1,355 @@
+
+/* ==============================
+   MEDISLOT HOME PAGE
+================================ */
+
+.home-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+
+.home-hero {
+  padding: 65px 8%;
+  background: linear-gradient(120deg, #e3f2fd, #f8fbff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  line-height: 1.25;
+  color: #124e82;
+  margin-bottom: 18px;
+}
+
+.hero-content h1 span {
+  color: #1976b9;
+}
+
+.hero-content p {
+  font-size: 17px;
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.primary-btn {
+  background: #1769aa;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #10558d;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: white;
+  color: #1769aa;
+  border: 1px solid #1769aa;
+}
+
+.secondary-btn:hover {
+  background: #e8f3fc;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+  width: 42%;
+  max-width: 470px;
+  min-width: 280px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(23, 105, 170, 0.12);
+}
+
+/* COMMON SECTION */
+
+.home-section {
+  padding: 55px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: 29px;
+  color: #124e82;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* DASHBOARD STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5edf5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: 0.25s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(23, 105, 170, 0.10);
+}
+
+.stat-card h3 {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.stat-card h2 {
+  color: #1769aa;
+  font-size: 30px;
+  margin: 0;
+}
+
+.stat-card p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* DOCTOR SECTION */
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.doctor-card {
+  background: white;
+  border: 1px solid #e5edf5;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  transition: 0.25s;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.doctor-card img {
+  width: 105px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.doctor-card h3 {
+  color: #124e82;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.doctor-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 7px 0;
+}
+
+.doctor-fee {
+  color: #1769aa !important;
+  font-size: 17px !important;
+  font-weight: 700;
+}
+
+/* WHY CHOOSE US */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  background: white;
+  padding: 28px 22px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e5edf5;
+  transition: 0.25s;
+}
+
+.feature-card:hover {
+  border-color: #1769aa;
+  transform: translateY(-4px);
+}
+
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  background: #e8f3fc;
+  color: #1769aa;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px;
+  font-size: 25px;
+}
+
+.feature-card h3 {
+  color: #124e82;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.feature-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* CALL TO ACTION */
+
+.home-cta {
+  margin: 25px 8% 55px;
+  padding: 45px 25px;
+  background: #1769aa;
+  color: white;
+  text-align: center;
+  border-radius: 14px;
+}
+
+.home-cta h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.home-cta p {
+  color: #e2effa;
+  margin-bottom: 23px;
+  line-height: 1.6;
+}
+
+.home-cta a {
+  display: inline-block;
+  background: white;
+  color: #1769aa;
+  text-decoration: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.home-cta a:hover {
+  background: #e8f3fc;
+}
+
+/* FOOTER */
+
+.home-footer {
+  background: #103f68;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.home-footer p {
+  font-size: 14px;
+  color: #dbeafe;
+  line-height: 1.6;
+  margin: 5px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .doctors-grid,
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 650px) {
+  .home-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .stats-grid,
+  .doctors-grid,
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-section {
+    padding: 40px 6%;
+  }
+
+  .home-cta {
+    margin: 15px 6% 35px;
+  }
+}

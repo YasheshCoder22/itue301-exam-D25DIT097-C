@@ -1,0 +1,105 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #222;
+}
+
+.navbar {
+  background: #1266a5;
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+button {
+  background: #1266a5;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.navbar button {
+  background: white;
+  color: #1266a5;
+}
+
+.page-container {
+  padding: 50px;
+  text-align: center;
+}
+
+.form-container {
+  width: 350px;
+  margin: 70px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px #ddd;
+}
+
+.form-container h2 {
+  margin-bottom: 12px;
+}
+
+.form-container p {
+  margin-bottom: 20px;
+}
+
+.form-container input,
+.appointment-form input,
+.appointment-form select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-container button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+}
+
+.appointment-form {
+  width: 350px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.appointment-form label {
+  display: block;
+  margin-top: 12px;
+}
+
+.appointment-card {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+}
